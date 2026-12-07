@@ -1,10 +1,11 @@
 sted,temperatur,tid,lat,lon,kart,kilde
-Åmotdammen,2,2026-12-06T13:37:41+01:00,59.91903,11.02716,"[Vis på kart](https://www.google.com/maps?q=59.91903,11.02716)",Yr
-Myrdammen,2.05,2026-12-06T13:41:33+01:00,59.86241,11.07867,"[Vis på kart](https://www.google.com/maps?q=59.86241,11.07867)",Yr
-Glomma v/Fetsund bru,1.7,2026-12-05T11:00:00Z,59.9209,11.15315,"[Vis på kart](https://www.google.com/maps?q=59.9209,11.15315)",NVE
-Glomma v/Blaker,1.1,2026-12-05T11:00:00Z,60.00438,11.2997,"[Vis på kart](https://www.google.com/maps?q=60.00438,11.2997)",NVE
-Langvatnet,2.7,2026-12-06T11:00:00Z,59.93079,10.96598,"[Vis på kart](https://www.google.com/maps?q=59.93079,10.96598)",NVE
-Mønevann,3,2026-12-06T11:00:00Z,59.87665,10.99001,"[Vis på kart](https://www.google.com/maps?q=59.87665,10.99001)",NVE
-Storsjøen i Odalen,1.5,2026-12-05T11:00:00Z,60.3772,11.55539,"[Vis på kart](https://www.google.com/maps?q=60.3772,11.55539)",NVE
-Tisjøen,3.5,2026-12-06T11:00:00Z,60.40721,11.13885,"[Vis på kart](https://www.google.com/maps?q=60.40721,11.13885)",NVE
-Ellingsjøen,2.4,2026-12-06T11:00:00Z,60.24234,11.40178,"[Vis på kart](https://www.google.com/maps?q=60.24234,11.40178)",NVE
+Minnevika,2.5,2026-12-06T20:41:00+01:00,60.39393,11.23309,"[Vis på kart](https://www.google.com/maps?q=60.39393,11.23309)",Yr
+Åmotdammen,1.93,2026-12-07T17:02:12+01:00,59.91903,11.02716,"[Vis på kart](https://www.google.com/maps?q=59.91903,11.02716)",Yr
+Myrdammen,1.93,2026-12-07T17:06:43+01:00,59.86241,11.07867,"[Vis på kart](https://www.google.com/maps?q=59.86241,11.07867)",Yr
+Glomma v/Fetsund bru,1.7,2026-12-06T11:00:00Z,59.9209,11.15315,"[Vis på kart](https://www.google.com/maps?q=59.9209,11.15315)",NVE
+Glomma v/Blaker,1.1,2026-12-06T11:00:00Z,60.00438,11.2997,"[Vis på kart](https://www.google.com/maps?q=60.00438,11.2997)",NVE
+Langvatnet,2.6,2026-12-07T11:00:00Z,59.93079,10.96598,"[Vis på kart](https://www.google.com/maps?q=59.93079,10.96598)",NVE
+Mønevann,3.2,2026-12-07T11:00:00Z,59.87665,10.99001,"[Vis på kart](https://www.google.com/maps?q=59.87665,10.99001)",NVE
+Storsjøen i Odalen,1.5,2026-12-06T11:00:00Z,60.3772,11.55539,"[Vis på kart](https://www.google.com/maps?q=60.3772,11.55539)",NVE
+Tisjøen,3.5,2026-12-07T11:00:00Z,60.40721,11.13885,"[Vis på kart](https://www.google.com/maps?q=60.40721,11.13885)",NVE
+Ellingsjøen,2.4,2026-12-07T11:00:00Z,60.24234,11.40178,"[Vis på kart](https://www.google.com/maps?q=60.24234,11.40178)",NVE
